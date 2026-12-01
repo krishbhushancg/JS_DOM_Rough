@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counter</title>
+    <script src="counter.js" defer></script>
+    <style>
+        .cont{
+            border: 5px solid red;
+            height: fit-content;
+            width: fit-content;
+            padding: 50px;
+            margin: auto;
+
+        }
+
+        #count{
+            padding-left: 50px;
+        }
+
+        .add{
+            background-color: green;
+        }
+
+        .subtract{
+            background-color: red;
+        }
+
+        #status{
+            padding-left: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="cont">
+    <h1>Counter</h1>
+
+    <h1 id="count">0</h1>
+    <h2 id="status">Status</h2>
+    <button onclick="decrement()" class="subtract">-</button>
+    <button onclick="reset()">Reset</button>
+    <button onclick="increment()" class="add">+</button>
+
+    </div>
+
+
+</body>
+</html>
