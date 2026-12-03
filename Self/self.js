@@ -1,41 +1,19 @@
-const heading = document.getElementById("head");
-const message = document.getElementById("message");
-const button = document.getElementById("btn");
+let a =document.getElementsByClassName("para")
 
-button.addEventListener("click", function() {
-  // Change text
-  heading.textContent = "DOM is Working!";
-  
-  // Change style
-  heading.style.color = "crimson";
-  heading.style.backgroundColor = "#ffe6e6";
-  
-  // Change paragraph
-  message.textContent = "You successfully manipulated the DOM!";
-  message.style.fontSize = "18px";
-});
+console.log(a[0])
+console.log(a[1])
+console.log(a[2])
+console.log(a)
 
-const btn = document.querySelector("#submitBtn");
+let b=document.getElementsByTagName("p")
+console.log(b)
 
-btn.addEventListener("click", function () {
-  alert("Button was clicked!");
-});
+let c=document.querySelector(".para")
+console.log(c)
 
-const card = document.querySelector(".product-card");
+let d=document.querySelectorAll(".para")
+console.log(d)
 
 
-
-card.addEventListener("mouseover", () => {
-  card.style.boxShadow = "0 8px 20px rgba(202, 37, 37, 0.2)";
-});
-
-card.addEventListener("mouseout", () => {
-  card.style.boxShadow = "none";
-});
-
-
-let btn2=document.getElementById("btn2")
-document.addEventListener("contextmenu", function (e) {
-  e.preventDefault(); // stop the default right-click menu
-  alert("Custom menu can be shown here");
-});
+let e=document.getElementById("test")
+console.log(e)

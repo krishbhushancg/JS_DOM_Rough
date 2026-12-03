@@ -58,11 +58,10 @@ let head=document.getElementById("head")
 head.replaceWith(para)
 
 para.classList.add("para")
+console.log(para)
 
-const here = document.querySelector(".para");
-
-here.addEventListener("click", function () {
-    para.classList.remove("para");
+para.addEventListener("click", function () {
+    para.classList.toggle("para");
 });
 
 
