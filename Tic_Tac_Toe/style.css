@@ -1,0 +1,38 @@
+.cont{
+    display: flex;
+}
+
+.main{
+    height: 400px;
+    width: 400px;
+    margin: auto;
+}
+
+.box{
+    display: flex;
+    flex-direction: row;
+    border: 2px solid black;
+    height: 33%;
+    width: 100%;
+}
+
+
+.box .inbox{
+    border: 2px solid black;
+    height: 100%;
+    width: 33%;
+    margin: auto;
+    display
+    : flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#reset{
+    height: 40px;
+    width: 80px;
+}
+
+
