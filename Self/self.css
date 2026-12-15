@@ -1,7 +1,7 @@
 
         body {
             font-family: Arial;
-            background: #1c1c2b;
+            background: black;
             color: white;
             text-align: center;
             padding: 30px;
@@ -48,7 +48,6 @@
 
         #output {
             margin: 25px auto;
-            height: 150px;
             padding: 15px;
             width: 350px;
             border-radius: 10px;
@@ -79,4 +78,47 @@
         .reset {
             background: #636e72 !important;
         }
+        #newtab{
+            padding: 30px;
+            color: white;
+            height: 300px;
+            width: 300px;
+            margin: auto;
+            background-color: #00d9ff;
+            border:4px solid #00b894;
+        }
 
+
+        .red {
+            background: red !important;
+        }
+
+        .blue {
+            background: blue !important;
+        }
+
+        .green {
+            background: green !important;
+        }
+
+        .big {
+            transform: scale(1.1);
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 7px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+
+
+        .new{
+            padding: 300px;
+            background-color: cyan;
+        }
+
+        .nayab{
+            background-color: red;
+        }

@@ -151,7 +151,7 @@ form1.addEventListener("submit", function (e) {
 
 
 //q6
-let box = document.getElementById("box");
+let box1 = document.getElementById("box");
 
 document.addEventListener("keydown", function (event) {
 
@@ -161,7 +161,7 @@ document.addEventListener("keydown", function (event) {
         let g = Math.floor(Math.random() * 256);
         let b = Math.floor(Math.random() * 256);
 
-        box.style.backgroundColor = "rgb(" + r + "," + g + "," + b + ")";
+        box1.style.backgroundColor = "rgb(" + r + "," + g + "," + b + ")";
         // box.style.backgroundColor="rgb("+r+","+g+","+b+")"
     }
 
@@ -296,7 +296,7 @@ let form = document.getElementById("myForm");
         let name = document.getElementById("name");
         let email = document.getElementById("email");
         let course = document.getElementById("course");
-        let output = document.getElementById("output");
+        let output1 = document.getElementById("output");
 
         function showMessage(message, color) {
 
@@ -305,7 +305,7 @@ let form = document.getElementById("myForm");
             p.innerHTML = message;
             p.className = color;
 
-            output.appendChild(p);
+            output1.appendChild(p);
 
         }
 
@@ -342,12 +342,66 @@ let form = document.getElementById("myForm");
 
 
 
+ let box = document.getElementById("box");
+        let output = document.getElementById("output");
+
+        // 1. ADD
+        document.getElementById("add").addEventListener("click", function() {
+            box.classList.add("red");
+            output.innerHTML = "Red class added!";
+        });
+
+        // 2. REMOVE
+        document.getElementById("remove").addEventListener("click", function() {
+            box.classList.remove("red");
+            output.innerHTML = "Red class removed!";
+        });
+
+        // 3. TOGGLE
+        document.getElementById("toggle").addEventListener("click", function() {
+            box.classList.toggle("big");
+            output.innerHTML = "Big class toggled!";
+        });
+
+        // 4. CONTAINS
+        document.getElementById("check").addEventListener("click", function() {
+            let result = box.classList.contains("red");
+            output.innerHTML = "Does box contain red? " + result;
+        });
+
+        // 5. REPLACE
+        document.getElementById("replace").addEventListener("click", function() {
+            box.classList.replace("red", "blue");
+            output.innerHTML = "Red class replaced with blue!";
+        });
+
+        let btn33=document.querySelector(".nayab")
+    btn33.addEventListener("click",function(){
+    btn33.classList.toggle("new")
+})
 
 
 
+const table = document.createElement('table');
+table.style.border = '1px solid black';
+table.border = '1';
+const tr = document.createElement('tr');
+const th = document.createElement('th');
+th.textContent = 'Subject';
+const th2 = document.createElement('th');
+th2.textContent = 'Grade';
+tr.appendChild(th);
+tr.appendChild(th2);
+table.appendChild(tr);
+document.body.appendChild(table);
 
+table.classList.add('table');
+table.style.width = '50%';
 
-
+btn.addEventListener('click', () => {
+    btn.classList.toggle('table');
+    table.style.backgroundColor = btn.classList.contains('table') ? 'lightblue' : 'lightyellow';
+});
 
 
 
